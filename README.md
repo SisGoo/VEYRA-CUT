@@ -54,3 +54,11 @@
 
 **VEYRA® CUT · MuzTox Software**  
 Прежнее название — SIMAVENTE AutoCut. Приложение бесплатно. Исходный код редактора закрыт. Здесь размещаются описания и готовые выпуски для Windows.
+
+## Социальные сети разработчика
+
+Новости, обзоры, ремонт техники и обновления приложений VEYRA.
+
+[![YouTube](https://img.shields.io/badge/YouTube-SIMAVENTE-00FF88?style=for-the-badge&logo=youtube&logoColor=white&labelColor=161A22)](https://youtube.com/@simavente)
+[![Instagram](https://img.shields.io/badge/Instagram-SIMA.VENTE-00FF88?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161A22)](https://instagram.com/sima.vente)
+[![Telegram](https://img.shields.io/badge/Telegram-SIMAVENTEDIY-00FF88?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161A22)](https://t.me/SIMAVENTEDIY)
