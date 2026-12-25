@@ -6,7 +6,7 @@
 
 **Бесплатный видеоредактор для Windows 10 и 11 (64 бита)** от MuzTox Software. Помогает сократить длинную запись, убрать паузы и добавить субтитры. Подходит для обзоров, уроков, игровых нарезок и коротких роликов для Reels и Shorts.
 
-[![Скачать VEYRA CUT](https://img.shields.io/badge/Скачать-VEYRA%20CUT%20%E2%86%93-00FF88?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/SisGoo/VEYRA-CUT/releases/latest/download/VEYRA-CUT-Setup.exe)
+[![Скачать VEYRA CUT](https://img.shields.io/badge/Скачать-VEYRA%20CUT%20%E2%86%93-237A50?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/SisGoo/VEYRA-CUT/releases/latest/download/VEYRA-CUT-Setup.exe)
 
 **Версия 1.1.0 · Windows x64 · Бесплатно** · [Описание релиза](https://github.com/SisGoo/VEYRA-CUT/releases/latest)
 
@@ -59,6 +59,6 @@
 
 Новости, обзоры, ремонт техники и обновления приложений VEYRA.
 
-[![YouTube](https://img.shields.io/badge/YouTube-SIMAVENTE-00FF88?style=for-the-badge&logo=youtube&logoColor=white&labelColor=161A22)](https://youtube.com/@simavente)
-[![Instagram](https://img.shields.io/badge/Instagram-SIMA.VENTE-00FF88?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161A22)](https://instagram.com/sima.vente)
-[![Telegram](https://img.shields.io/badge/Telegram-SIMAVENTEDIY-00FF88?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161A22)](https://t.me/SIMAVENTEDIY)
+[![YouTube](https://img.shields.io/badge/YouTube-SIMAVENTE-237A50?style=for-the-badge&logo=youtube&logoColor=white&labelColor=161A22)](https://youtube.com/@simavente)
+[![Instagram](https://img.shields.io/badge/Instagram-SIMA.VENTE-237A50?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161A22)](https://instagram.com/sima.vente)
+[![Telegram](https://img.shields.io/badge/Telegram-SIMAVENTEDIY-237A50?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161A22)](https://t.me/SIMAVENTEDIY)
