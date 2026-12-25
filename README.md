@@ -6,7 +6,11 @@
 
 **Бесплатный видеоредактор для Windows 10 и 11 (64 бита)** от MuzTox Software. Помогает сократить длинную запись, убрать паузы и добавить субтитры. Подходит для обзоров, уроков, игровых нарезок и коротких роликов для Reels и Shorts.
 
-> **Версия 1.1.0 готовится к публикации.** Установщик будет доступен в разделе [Releases](https://github.com/SisGoo/VEYRA-CUT/releases). Архивы *Source code* содержат материалы этой страницы.
+[![Скачать VEYRA CUT](https://img.shields.io/badge/Скачать-VEYRA%20CUT%20%E2%86%93-00FF88?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/SisGoo/VEYRA-CUT/releases/latest/download/VEYRA-CUT-Setup.exe)
+
+**Версия 1.1.0 · Windows x64 · Бесплатно** · [Описание релиза](https://github.com/SisGoo/VEYRA-CUT/releases/latest)
+
+Ссылка ведёт на установщик последней опубликованной версии. Архивы *Source code* содержат материалы этой страницы.
 
 ## Из длинной записи в короткий ролик
 
